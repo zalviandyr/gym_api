@@ -1,0 +1,24 @@
+{
+  "configurations": [
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:gym_api}",
+      "name": "Debug gym_api",
+      "target": "gym_api",
+      "configuration": "debug",
+      "preLaunchTask": "swift: Build Debug gym_api"
+    },
+    {
+      "type": "swift",
+      "request": "launch",
+      "args": [],
+      "cwd": "${workspaceFolder:gym_api}",
+      "name": "Release gym_api",
+      "target": "gym_api",
+      "configuration": "release",
+      "preLaunchTask": "swift: Build Release gym_api"
+    }
+  ]
+}
