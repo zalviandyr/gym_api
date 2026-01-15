@@ -1,13 +1,18 @@
 import Vapor
+import VaporProxy
 
 func routes(_ app: Application) throws {
-    app.get { req async in
-        "It works!"
+    app.get("**") { req async throws in
+        try await req.fileio.asyncStreamFile(at: app.directory.publicDirectory + "index.html")
     }
 
-    app.get("hello") { req async -> String in
-        "Hello, world!"
-    }
+    app.middleware.use(
+        Proxy(
+            passPathsUnder: "/mockpass",
+            to: URL(string: "https://mockpass.demos.sg")!,
+            configuration: .init(log: true)
+        )
+    )
 
-    try app.register(collection: GymController())
+    try app.grouped("api").register(collection: GymController())
 }

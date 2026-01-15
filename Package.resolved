@@ -1,5 +1,5 @@
 {
-  "originHash" : "297e184ba481548da61c63a42a7574cf56a94a6d0d6b568490f6023ad7ec5fe4",
+  "originHash" : "11b3289f343748cccca65154ed2e31286bf51488b29004f9ecbf3ccdb253b4c4",
   "pins" : [
     {
       "identity" : "async-http-client",
@@ -296,6 +296,24 @@
       "state" : {
         "revision" : "6f3db7122ccffb28e11e121c3797a176fcb88796",
         "version" : "4.121.1"
+      }
+    },
+    {
+      "identity" : "vapor-forwarded-host",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/vsevolod-volkov/vapor-forwarded-host.git",
+      "state" : {
+        "revision" : "c88b8d5ca984fc3c76636bbb17cd5279758cb1a3",
+        "version" : "0.2.0"
+      }
+    },
+    {
+      "identity" : "vapor-proxy",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/vsevolod-volkov/vapor-proxy.git",
+      "state" : {
+        "revision" : "69e7acaf605265392d4a54547fc0af5018c17e2c",
+        "version" : "0.7.2"
       }
     },
     {

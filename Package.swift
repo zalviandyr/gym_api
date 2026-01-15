@@ -14,6 +14,8 @@ let package = Package(
         // Database dependencies
         .package(url: "https://github.com/vapor/fluent.git", from: "4.13.0"),
         .package(url: "https://github.com/vapor/fluent-postgres-driver.git", from: "2.12.0"),
+        // Other dependencies
+        .package(url: "https://github.com/vsevolod-volkov/vapor-proxy.git", from: "0.7.2"),
     ],
     targets: [
         .executableTarget(
@@ -25,6 +27,8 @@ let package = Package(
                 // Database dependencies
                 .product(name: "Fluent", package: "fluent"),
                 .product(name: "FluentPostgresDriver", package: "fluent-postgres-driver"),
+                // Other dependencies
+                .product(name: "VaporProxy", package: "vapor-proxy"),
             ],
             swiftSettings: swiftSettings
         ),
